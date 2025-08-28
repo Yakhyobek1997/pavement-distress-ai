@@ -1,0 +1,17 @@
+@"
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Training outputs & models
+reports/
+runs/
+weights/
+*.pt
+*.onnx
+
+# Data (ignore all datasets)
+datasets/
+"@ | Set-Content -Encoding UTF8 .gitignore

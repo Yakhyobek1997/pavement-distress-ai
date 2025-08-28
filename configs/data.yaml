@@ -1,0 +1,19 @@
+
+path: datasets/Mosquitonet
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: crack
+  1: alligator_crack
+  2: longitudinal_crack
+  3: transverse_crack
+  4: pothole
+  5: patch
+  6: manhole
+  7: rutting
+  8: repaired_area
+  9: faded_marking
+  10: damaged_marking
+  11: bump
+  12: other

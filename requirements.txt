@@ -1,0 +1,17 @@
+
+torch>=2.1
+torchvision>=0.16
+numpy
+opencv-python
+Pillow
+matplotlib
+pandas
+PyYAML
+scipy
+fastapi
+uvicorn
+pydantic
+onnx
+onnxruntime
+tqdm
+requests

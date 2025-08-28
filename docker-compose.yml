@@ -1,0 +1,19 @@
+
+version: "3.8"
+services:
+  api:
+    build: .
+    ports: ["3000:3000"]
+    volumes:
+      - ./reports:/app/reports
+      - ./datasets:/app/datasets
+      - ./configs:/app/configs
+  demo:
+    build: .
+    command: streamlit run ui/streamlit_app.py --server.port=8501 --server.address=0.0.0.0
+    ports: ["8501:8501"]
+    volumes:
+      - ./reports:/app/reports
+      - ./configs:/app/configs
+      - ./assets:/app/assets
+      - ./ui:/app/ui
